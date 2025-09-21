@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Compose Email</title>
+</head>
+<body>
+<h1>Compose Email</h1>
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Send Email</button>
+    <button type="button" onclick="window.location.href='{% url 'login' %}'">Back</button></form>
+</body>
+</html>

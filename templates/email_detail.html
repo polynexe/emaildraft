@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<h1>{{ email.subject }}</h1>
+<small>From: {{ email.from_email }}</small><br>
+<hr>
+<br/>
+{{ email.body|safe }}
+</body>
+</html>
